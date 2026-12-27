@@ -76,6 +76,10 @@ for load balancers.
 - No SSO, SCIM or email verification.
 - No schema migrations. Delete `data/` after pulling a schema change.
 
+## Questions about a suggestion?
+
+[Ask in Q&A](https://github.com/trippusultan/aria/discussions/new?category=q-a) with a made-up sentence and the task you expected Aria to suggest. For setup questions, mention the provider and the step where you got stuck. Keep real messages and credentials private.
+
 ## Docs
 
 - `/docs/` in the running app: REST API reference and guides

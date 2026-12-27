@@ -1,0 +1,33 @@
+body:
+- type: markdown
+  attributes:
+    value: '**This question is public.** Use fictional messages and names. Never paste meeting notes, email
+      addresses, OAuth secrets or tokens.'
+- type: dropdown
+  id: topic
+  attributes:
+    label: Which part of Aria is involved?
+    options:
+    - First run or sample data
+    - Meeting or email connection
+    - Suggested action or due date
+    - Task ownership
+    - Deployment
+    - Something else
+  validations:
+    required: true
+- type: input
+  id: setup
+  attributes:
+    label: How are you running Aria?
+    placeholder: Node 24 locally with sample data, or Docker with a Gmail connection
+  validations:
+    required: true
+- type: textarea
+  id: question
+  attributes:
+    label: What did you expect Aria to do?
+    placeholder: In a fictional meeting, Jo says “I’ll send Sam the draft Friday.” How should I check who owns
+      that task?
+  validations:
+    required: true
