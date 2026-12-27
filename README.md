@@ -3,19 +3,25 @@
 [![test](https://github.com/trippusultan/aria/actions/workflows/test.yml/badge.svg)](https://github.com/trippusultan/aria/actions/workflows/test.yml) ![node](https://img.shields.io/badge/node-%E2%89%A522.13-black) ![deps](https://img.shields.io/badge/npm%20deps-0-black) ![license](https://img.shields.io/badge/license-MIT-black)
 
 Aria reads your meetings and email and suggests the action items in them, each with the exact quote it came from.
-Nothing becomes a task until you accept it. Accepted tasks are tracked against the people involved: what you owe
-them, what they owe you, and when.
+By default, you review suggestions before they become tasks. In Settings, you can let Aria automatically
+open high-confidence suggestions that have a stakeholder. Aria tracks what you owe each person, what
+they owe you, and when.
+
+## Run locally
 
 Node 22.13+ with no npm dependencies (`node:http`, `node:sqlite`, `node:crypto`), and a plain JavaScript front end
 with no build step.
 
 ```bash
-npm start      # http://localhost:4180
-npm test       # API and engine tests (node:test)
+git clone https://github.com/trippusultan/aria.git
+cd aria
+npm start
 ```
 
-Sign up, then choose **Load sample data** to try it with fictional meetings and email. Developer docs are served by
-the app at `/docs/`.
+Open <http://localhost:4180>, sign up, then choose **Load sample data** to try Aria with fictional meetings
+and email. The app serves the [developer docs](http://localhost:4180/docs/) on the same port.
+
+To run the API and engine tests, use `npm test` in a second terminal in the `aria` directory.
 
 ## Connecting real accounts
 
